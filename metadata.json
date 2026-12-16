@@ -1,0 +1,6 @@
+{
+  "name": "Smart Madrasa",
+  "description": "Mobile-first offline-capable bilingual Malayalam and English Madrasa learning, attendance, Ibadah tracker, and parent reporting PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
